@@ -1,5 +1,9 @@
 # MALES CLIENT – Ehrlicher Stand nach Phase 1–4
 
+## Update 25.12.2026: Es gibt jetzt einen gebauten Installer
+GitHub Actions (Windows) baut aus diesem Stand erfolgreich: Rust-Kern-Tests grün, TypeScript-Typprüfung grün, Tauri-App kompiliert, NSIS-Installer entsteht (Artifact `MalesClient-Installer`).
+Damit sind "nie gebaut/nie kompiliert" in den Tabellen unten **überholt** für Kompilierung und Typen. **Weiterhin ungetestet:** das Starten der App, jede Oberfläche, Login, Download, Minecraft-Start, Modrinth, Pack-Export in der App, alles gegen echte Server und gegen ein echtes Minecraft.
+
 Legende: ✅ getestet · 🟡 Code vorhanden, aber nie ausgeführt/gebaut · ⬜ nicht gebaut
 
 **Wichtig vorab:** Es wurde in dieser Umgebung nie ein echtes Minecraft gestartet, nie eine echte Server-API angesprochen und nie die Tauri-App gebaut (kein Zugriff auf crates.io/npm/Mojang). "✅" heißt: Die Logik besteht Tests mit selbst nachgebauten Testdaten, nicht, dass sie gegen die echte Welt bewiesen ist.
