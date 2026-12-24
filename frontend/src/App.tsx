@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Home } from "./pages/Home";
 import { Play } from "./pages/Play";
 import { Profiles } from "./pages/Profiles";
@@ -9,7 +9,7 @@ import { Performance } from "./pages/Performance";
 import { Settings } from "./pages/Settings";
 import { NotYet } from "./ui";
 
-const PAGES: [string, string, () => JSX.Element][] = [
+const PAGES: [string, string, () => ReactNode][] = [
   ["Home", "⌂", Home], ["Play", "▶", Play], ["Profiles", "☰", Profiles], ["Mods", "⚙", Mods], ["Texturepacks", "▦", Texturepacks],
   ["Males Texture Studio", "✎", Studio],
   ["Cosmetics", "✦", () => <NotYet phase="Phase 6" what="Das Cosmetics-System (Capes, Flügel, Hüte, Synchronisation)" />],
