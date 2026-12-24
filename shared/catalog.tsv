@@ -1,0 +1,129 @@
+# GENERIERT von tools/gen_catalog.py. Nicht von Hand ändern.
+# id	category	label	since	until	status	template
+wooden_sword	swords	Wooden Sword	1.8	1.13	ok	{item}/wood_sword.png
+wooden_sword	swords	Wooden Sword	1.13		ok	{item}/wooden_sword.png
+stone_sword	swords	Stone Sword	1.8	1.13	ok	{item}/stone_sword.png
+stone_sword	swords	Stone Sword	1.13		ok	{item}/stone_sword.png
+iron_sword	swords	Iron Sword	1.8	1.13	ok	{item}/iron_sword.png
+iron_sword	swords	Iron Sword	1.13		ok	{item}/iron_sword.png
+gold_sword	swords	Gold Sword	1.8	1.13	ok	{item}/gold_sword.png
+gold_sword	swords	Gold Sword	1.13		ok	{item}/golden_sword.png
+diamond_sword	swords	Diamond Sword	1.8	1.13	ok	{item}/diamond_sword.png
+diamond_sword	swords	Diamond Sword	1.13		ok	{item}/diamond_sword.png
+netherite_sword	swords	Netherite Sword	1.16		ok	{item}/netherite_sword.png
+wooden_axe	weapons	Wooden Axe	1.8	1.13	ok	{item}/wood_axe.png
+wooden_axe	weapons	Wooden Axe	1.13		ok	{item}/wooden_axe.png
+stone_axe	weapons	Stone Axe	1.8	1.13	ok	{item}/stone_axe.png
+stone_axe	weapons	Stone Axe	1.13		ok	{item}/stone_axe.png
+iron_axe	weapons	Iron Axe	1.8	1.13	ok	{item}/iron_axe.png
+iron_axe	weapons	Iron Axe	1.13		ok	{item}/iron_axe.png
+gold_axe	weapons	Gold Axe	1.8	1.13	ok	{item}/gold_axe.png
+gold_axe	weapons	Gold Axe	1.13		ok	{item}/golden_axe.png
+diamond_axe	weapons	Diamond Axe	1.8	1.13	ok	{item}/diamond_axe.png
+diamond_axe	weapons	Diamond Axe	1.13		ok	{item}/diamond_axe.png
+netherite_axe	weapons	Netherite Axe	1.16		ok	{item}/netherite_axe.png
+bow	weapons	Bow	1.8		ok	{item}/bow_standby.png
+bow_pulling_0	weapons	Bow (Spannen 0)	1.8		ok	{item}/bow_pulling_0.png
+bow_pulling_1	weapons	Bow (Spannen 1)	1.8		ok	{item}/bow_pulling_1.png
+bow_pulling_2	weapons	Bow (Spannen 2)	1.8		ok	{item}/bow_pulling_2.png
+crossbow	weapons	Crossbow	1.14		unverified	{item}/crossbow_standby.png
+trident	weapons	Trident	1.13		unverified	{item}/trident.png
+mace	weapons	Mace	1.21		unverified	{item}/mace.png
+shield_base	shields	Schild (ohne Banner)	1.9		unverified	entity/shield_base_nopattern.png
+shield_pattern	shields	Schild (Banner-Basis)	1.9		unverified	entity/shield_base.png
+leather_helmet	armor	Leather Helmet	1.8		ok	{item}/leather_helmet.png
+leather_chestplate	armor	Leather Chestplate	1.8		ok	{item}/leather_chestplate.png
+leather_leggings	armor	Leather Leggings	1.8		ok	{item}/leather_leggings.png
+leather_boots	armor	Leather Boots	1.8		ok	{item}/leather_boots.png
+chainmail_helmet	armor	Chainmail Helmet	1.8		ok	{item}/chainmail_helmet.png
+chainmail_chestplate	armor	Chainmail Chestplate	1.8		ok	{item}/chainmail_chestplate.png
+chainmail_leggings	armor	Chainmail Leggings	1.8		ok	{item}/chainmail_leggings.png
+chainmail_boots	armor	Chainmail Boots	1.8		ok	{item}/chainmail_boots.png
+iron_helmet	armor	Iron Helmet	1.8		ok	{item}/iron_helmet.png
+iron_chestplate	armor	Iron Chestplate	1.8		ok	{item}/iron_chestplate.png
+iron_leggings	armor	Iron Leggings	1.8		ok	{item}/iron_leggings.png
+iron_boots	armor	Iron Boots	1.8		ok	{item}/iron_boots.png
+gold_helmet	armor	Gold Helmet	1.8	1.13	ok	{item}/gold_helmet.png
+gold_helmet	armor	Gold Helmet	1.13		ok	{item}/golden_helmet.png
+gold_chestplate	armor	Gold Chestplate	1.8	1.13	ok	{item}/gold_chestplate.png
+gold_chestplate	armor	Gold Chestplate	1.13		ok	{item}/golden_chestplate.png
+gold_leggings	armor	Gold Leggings	1.8	1.13	ok	{item}/gold_leggings.png
+gold_leggings	armor	Gold Leggings	1.13		ok	{item}/golden_leggings.png
+gold_boots	armor	Gold Boots	1.8	1.13	ok	{item}/gold_boots.png
+gold_boots	armor	Gold Boots	1.13		ok	{item}/golden_boots.png
+diamond_helmet	armor	Diamond Helmet	1.8		ok	{item}/diamond_helmet.png
+diamond_chestplate	armor	Diamond Chestplate	1.8		ok	{item}/diamond_chestplate.png
+diamond_leggings	armor	Diamond Leggings	1.8		ok	{item}/diamond_leggings.png
+diamond_boots	armor	Diamond Boots	1.8		ok	{item}/diamond_boots.png
+netherite_helmet	armor	Netherite Helmet	1.16		ok	{item}/netherite_helmet.png
+netherite_chestplate	armor	Netherite Chestplate	1.16		ok	{item}/netherite_chestplate.png
+netherite_leggings	armor	Netherite Leggings	1.16		ok	{item}/netherite_leggings.png
+netherite_boots	armor	Netherite Boots	1.16		ok	{item}/netherite_boots.png
+leather_worn_1	armor	Leather getragen (Körper/Helm/Schuhe)	1.8	1.21.2	ok	models/armor/leather_layer_1.png
+leather_worn_1	armor	Leather getragen (Körper/Helm/Schuhe)	1.21.2		unverified	entity/equipment/humanoid/leather.png
+leather_worn_2	armor	Leather getragen (Hose)	1.8	1.21.2	ok	models/armor/leather_layer_2.png
+leather_worn_2	armor	Leather getragen (Hose)	1.21.2		unverified	entity/equipment/humanoid_leggings/leather.png
+chainmail_worn_1	armor	Chainmail getragen (Körper/Helm/Schuhe)	1.8	1.21.2	ok	models/armor/chainmail_layer_1.png
+chainmail_worn_1	armor	Chainmail getragen (Körper/Helm/Schuhe)	1.21.2		unverified	entity/equipment/humanoid/chainmail.png
+chainmail_worn_2	armor	Chainmail getragen (Hose)	1.8	1.21.2	ok	models/armor/chainmail_layer_2.png
+chainmail_worn_2	armor	Chainmail getragen (Hose)	1.21.2		unverified	entity/equipment/humanoid_leggings/chainmail.png
+iron_worn_1	armor	Iron getragen (Körper/Helm/Schuhe)	1.8	1.21.2	ok	models/armor/iron_layer_1.png
+iron_worn_1	armor	Iron getragen (Körper/Helm/Schuhe)	1.21.2		unverified	entity/equipment/humanoid/iron.png
+iron_worn_2	armor	Iron getragen (Hose)	1.8	1.21.2	ok	models/armor/iron_layer_2.png
+iron_worn_2	armor	Iron getragen (Hose)	1.21.2		unverified	entity/equipment/humanoid_leggings/iron.png
+gold_worn_1	armor	Gold getragen (Körper/Helm/Schuhe)	1.8	1.21.2	ok	models/armor/gold_layer_1.png
+gold_worn_1	armor	Gold getragen (Körper/Helm/Schuhe)	1.21.2		unverified	entity/equipment/humanoid/gold.png
+gold_worn_2	armor	Gold getragen (Hose)	1.8	1.21.2	ok	models/armor/gold_layer_2.png
+gold_worn_2	armor	Gold getragen (Hose)	1.21.2		unverified	entity/equipment/humanoid_leggings/gold.png
+diamond_worn_1	armor	Diamond getragen (Körper/Helm/Schuhe)	1.8	1.21.2	ok	models/armor/diamond_layer_1.png
+diamond_worn_1	armor	Diamond getragen (Körper/Helm/Schuhe)	1.21.2		unverified	entity/equipment/humanoid/diamond.png
+diamond_worn_2	armor	Diamond getragen (Hose)	1.8	1.21.2	ok	models/armor/diamond_layer_2.png
+diamond_worn_2	armor	Diamond getragen (Hose)	1.21.2		unverified	entity/equipment/humanoid_leggings/diamond.png
+netherite_worn_1	armor	Netherite getragen (Körper/Helm/Schuhe)	1.16	1.21.2	ok	models/armor/netherite_layer_1.png
+netherite_worn_1	armor	Netherite getragen (Körper/Helm/Schuhe)	1.21.2		unverified	entity/equipment/humanoid/netherite.png
+netherite_worn_2	armor	Netherite getragen (Hose)	1.16	1.21.2	ok	models/armor/netherite_layer_2.png
+netherite_worn_2	armor	Netherite getragen (Hose)	1.21.2		unverified	entity/equipment/humanoid_leggings/netherite.png
+golden_apple	pvp_items	Golden Apple	1.8	1.13	ok	{item}/apple_golden.png
+golden_apple	pvp_items	Golden Apple	1.13		ok	{item}/golden_apple.png
+enchanted_golden_apple	pvp_items	Enchanted Golden Apple	1.13		ok	{item}/enchanted_golden_apple.png
+ender_pearl	pvp_items	Ender Pearl	1.8		ok	{item}/ender_pearl.png
+fishing_rod	pvp_items	Fishing Rod	1.8	1.13	ok	{item}/fishing_rod_uncast.png
+fishing_rod	pvp_items	Fishing Rod	1.13		unverified	{item}/fishing_rod.png
+fishing_rod_cast	pvp_items	Fishing Rod (ausgeworfen)	1.8		ok	{item}/fishing_rod_cast.png
+snowball	pvp_items	Snowball	1.8		ok	{item}/snowball.png
+egg	pvp_items	Egg	1.8		ok	{item}/egg.png
+arrow	pvp_items	Arrow	1.8		ok	{item}/arrow.png
+totem	pvp_items	Totem of Undying	1.11	1.13	unverified	{item}/totem.png
+totem	pvp_items	Totem of Undying	1.13		ok	{item}/totem_of_undying.png
+potion	pvp_items	Potion	1.8	1.13	ok	{item}/potion_bottle_drinkable.png
+potion	pvp_items	Potion	1.13		ok	{item}/potion.png
+splash_potion	pvp_items	Splash Potion	1.8	1.13	ok	{item}/potion_bottle_splash.png
+splash_potion	pvp_items	Splash Potion	1.13		ok	{item}/splash_potion.png
+potion_overlay	pvp_items	Potion (Farb-Overlay)	1.8		ok	{item}/potion_overlay.png
+obsidian	pvp_items	Obsidian	1.8		ok	{block}/obsidian.png
+cobblestone	pvp_items	Cobblestone	1.8		ok	{block}/cobblestone.png
+end_stone	pvp_items	End Stone	1.8		ok	{block}/end_stone.png
+glass	pvp_items	Glass	1.8		ok	{block}/glass.png
+tnt_side	pvp_items	TNT (Seite)	1.8		ok	{block}/tnt_side.png
+tnt_top	pvp_items	TNT (oben)	1.8		ok	{block}/tnt_top.png
+oak_planks	pvp_items	Oak Planks	1.8	1.13	ok	{block}/planks_oak.png
+oak_planks	pvp_items	Oak Planks	1.13		ok	{block}/oak_planks.png
+white_wool	pvp_items	White Wool	1.8	1.13	ok	{block}/wool_colored_white.png
+white_wool	pvp_items	White Wool	1.13		ok	{block}/white_wool.png
+particle_sheet	effects	Partikel-Sheet (Crit, Rauch, Feuer, Verzauberung …)	1.8	1.13	ok	particle/particles.png
+particle_crit	effects	Critical-Hit-Partikel	1.13		unverified	particle/critical_hit.png
+particle_flame	effects	Feuer-Partikel	1.13		unverified	particle/flame.png
+particle_enchanted_hit	effects	Verzauberter Treffer	1.13		unverified	particle/enchanted_hit.png
+particle_glint	effects	Verzauberungs-Glitzern	1.13		unverified	particle/glint.png
+particle_explosion	effects	Explosion (Frame 0)	1.13		unverified	particle/explosion_0.png
+particle_splash	effects	Wasser-Splash (Frame 0)	1.13		unverified	particle/splash_0.png
+enchant_glint_item	effects	Verzauberungs-Glint (Item)	1.8		unverified	misc/enchanted_item_glint.png
+gui_widgets	gui	Hotbar + Widgets (Sheet)	1.8	1.20.2	ok	gui/widgets.png
+gui_icons	gui	Herzen, Hunger, Crosshair, XP (Sheet)	1.8	1.20.2	ok	gui/icons.png
+gui_inventory	gui	Inventar	1.8		ok	gui/container/inventory.png
+gui_hotbar	gui	Hotbar	1.20.2		unverified	gui/sprites/hud/hotbar.png
+gui_crosshair	gui	Crosshair	1.20.2		unverified	gui/sprites/hud/crosshair.png
+gui_heart_full	gui	Herz (voll)	1.20.2		unverified	gui/sprites/hud/heart/full.png
+gui_food_full	gui	Hunger (voll)	1.20.2		unverified	gui/sprites/hud/food_full.png
+gui_xp_bg	gui	XP-Leiste (Hintergrund)	1.20.2		unverified	gui/sprites/hud/experience_bar_background.png
+gui_xp_fg	gui	XP-Leiste (gefüllt)	1.20.2		unverified	gui/sprites/hud/experience_bar_progress.png

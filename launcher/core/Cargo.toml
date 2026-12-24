@@ -1,0 +1,8 @@
+[package]
+name = "males-core"
+version = "0.1.0"
+edition = "2021"
+description = "Males Client: plattformunabhängiger Kern (Profile, Versionen, Start, Mods, Texture Studio). Nur Standardbibliothek, damit alles offline testbar ist."
+
+[dependencies]
+# bewusst leer: HTTP, Keyring und UI liegen in src-tauri

@@ -1,0 +1,15 @@
+[package]
+name = "males-client"
+version = "0.1.0"
+edition = "2021"
+description = "Males Client Desktop-App (Tauri-Hülle um males-core)"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+males-core = { path = "../core" }
+tauri = { version = "2", features = [] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+keyring = { version = "3", features = ["windows-native"] }
+dirs = "5"

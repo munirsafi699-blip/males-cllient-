@@ -1,0 +1,16 @@
+{
+  "name": "Males Blue PvP",
+  "textures": [
+    "wooden_sword",
+    "stone_sword",
+    "iron_sword",
+    "gold_sword",
+    "diamond_sword",
+    "netherite_sword",
+    "ender_pearl",
+    "snowball",
+    "egg"
+  ],
+  "author": "Males Client (original, selbst gezeichnet)",
+  "license": "Teil von Males Client"
+}

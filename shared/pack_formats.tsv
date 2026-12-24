@@ -1,0 +1,27 @@
+# since	pack_format	status
+# Quelle: Minecraft-Wiki-Tabelle "Pack format" (aus dem Gedächtnis übernommen).
+# Maßgeblich ist immer die version.json im Client-Jar der Zielversion (Feld pack_version);
+# diese Tabelle ist nur der Fallback, wenn das Jar noch nicht heruntergeladen ist.
+1.6.1	1	ok
+1.9	2	ok
+1.11	3	ok
+1.13	4	ok
+1.15	5	ok
+1.16.2	6	ok
+1.17	7	ok
+1.18	8	ok
+1.19	9	ok
+1.19.3	12	ok
+1.19.4	13	ok
+1.20	15	ok
+1.20.2	18	ok
+1.20.3	22	ok
+1.20.5	32	ok
+1.21	34	ok
+1.21.2	42	ok
+1.21.4	46	ok
+1.21.5	55	ok
+1.21.6	63	ok
+1.21.7	64	ok
+1.21.9	69	unverified
+1.21.11	75	unverified

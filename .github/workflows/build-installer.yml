@@ -1,0 +1,28 @@
+name: Males Client Installer bauen
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Kern-Tests (Rust)
+        working-directory: launcher/core
+        run: cargo test
+      - name: Frontend installieren
+        working-directory: frontend
+        run: npm install
+      - name: Tauri-CLI installieren
+        run: cargo install tauri-cli --version "^2" --locked
+      - name: Installer bauen (Typprüfung + Frontend + NSIS-EXE)
+        working-directory: launcher/src-tauri
+        run: cargo tauri build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MalesClient-Installer
+          path: launcher/target/release/bundle/nsis/*.exe
